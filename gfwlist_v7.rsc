@@ -209,6 +209,7 @@
     "annas-archive.gd";
     "annas-archive.gl";
     "annas-archive.pk";
+    "anntw.com";
     "anobii.com";
     "anonfiles.com";
     "anonymouse.org";
@@ -292,6 +293,7 @@
     "asiansexdiary.com";
     "asiaone.com";
     "asiasociety.org";
+    "asiatimes.com";
     "ask.com";
     "askstudent.com";
     "askynz.net";
@@ -548,10 +550,12 @@
     "bullogger.com";
     "bumingbai.net";
     "bunbunhk.com";
+    "bunshun.jp";
     "busayari.com";
     "business-humanrights.org";
     "business.page";
     "businessinsider.com";
+    "businessinsider.jp";
     "businesstoday.com.tw";
     "busu.org";
     "buygpt.pro";
@@ -633,6 +637,7 @@
     "cdn.softlayer.net";
     "cdn.statically.io";
     "cdninstagram.com";
+    "cdns.com.tw";
     "cdp1998.org";
     "cdp2006.org";
     "cdpeu.org";
@@ -674,6 +679,8 @@
     "chenshan20042005.wordpress.com";
     "cherrysave.com";
     "chhongbi.org";
+    "chiangraitimes.com";
+    "chibanippo.co.jp";
     "chii.in";
     "china-mmm.net";
     "china-review.com.ua";
@@ -731,6 +738,7 @@
     "chromeexperiments.com";
     "chromestatus.com";
     "cht.com.tw";
+    "chugoku-np.co.jp";
     "ci-en.jp";
     "cia.gov";
     "cici.com";
@@ -786,6 +794,7 @@
     "cnbbnews.wordpress.com";
     "cnbeta.com.tw";
     "cnd.org";
+    "cnews.com.tw";
     "cnnews.chosun.com";
     "cnpolitics.org";
     "cnyes.com";
@@ -951,6 +960,7 @@
     "devpn.com";
     "devv.ai";
     "dh.net";
+    "diamond.jp";
     "diaoyuislands.org";
     "digiland.tw";
     "digisfera.com";
@@ -1470,6 +1480,7 @@
     "global.bing.com";
     "global.ssl.fastly.net";
     "globaljihad.net";
+    "globalnewstv.com.tw";
     "globalrescue.net";
     "globalvoices.org";
     "globalvoicesonline.org";
@@ -1777,6 +1788,7 @@
     "guangming.com.my";
     "guishan.org";
     "gumroad.com";
+    "gunosy.com";
     "gunsamerica.com";
     "gutteruncensored.com";
     "gvlib.com";
@@ -1883,6 +1895,7 @@
     "hmvdigital.com";
     "hnjhj.com";
     "hojemacau.com.mo";
+    "hokkaido-np.co.jp";
     "hola.com";
     "hola.org";
     "hole.thu.monster";
@@ -1961,6 +1974,7 @@
     "hyperrate.com";
     "hypothes.is";
     "hysteria.network";
+    "i-meihua.com";
     "i-scmp.com";
     "i.111666.best";
     "i.lithium.com";
@@ -2104,6 +2118,7 @@
     "ixquick.com";
     "iyouport.com";
     "iyouport.org";
+    "j-cast.com";
     "j.mp";
     "jable.tv";
     "jamestown.org";
@@ -2125,6 +2140,7 @@
     "javlibrary.com";
     "javmobile.net";
     "javseen.com";
+    "jbpress.ismedia.jp";
     "jcpenney.com";
     "jex.com";
     "jgoodies.com";
@@ -2171,6 +2187,7 @@
     "kagyuoffice.org.tw";
     "kakao.com";
     "kanald.com.tr";
+    "kanaloco.jp";
     "kannewyork.com";
     "kanshifang.com";
     "kantie.org";
@@ -2208,6 +2225,7 @@
     "kkbox.com";
     "kknews.cc";
     "knowyourmeme.com";
+    "kobe-np.co.jp";
     "kobo.com";
     "kobobooks.com";
     "kompozer.net";
@@ -2227,6 +2245,7 @@
     "kwcg.ca";
     "kwongwah.com.my";
     "kxsw.life";
+    "kyoto-np.co.jp";
     "kzaobao.com";
     "kzeng.info";
     "lab.skk.moe";
@@ -2368,6 +2387,7 @@
     "madthumbs.com";
     "mahjongsoul.com";
     "main-ecnpaper-economist.content.pugpig.com";
+    "mainichi.jp";
     "maiplus.com";
     "makemymood.com";
     "mandiant.com";
@@ -2629,7 +2649,9 @@
     "newindianexpress.com";
     "newmitbbs.com";
     "news.ebc.net.tw";
+    "news.livedoor.com";
     "news.mt.co.kr";
+    "news.ntv.co.jp";
     "news.seehua.com";
     "news.tvbs.com.tw";
     "news.ycombinator.com";
@@ -2637,8 +2659,10 @@
     "news18.com";
     "newsancai.com";
     "newsblur.com";
+    "newsdig.tbs.co.jp";
     "newshub.co.nz";
     "newsmax.com";
+    "newspicks.com";
     "newstamago.com";
     "newstapa.org";
     "newstatesman.com";
@@ -2668,6 +2692,7 @@
     "nic.gov";
     "nicoseiga.jp";
     "nicovideo.jp";
+    "nifty.com";
     "nightswatch.top";
     "nikke-en.com";
     "nikke-jp.com";
@@ -2676,6 +2701,7 @@
     "nikkei.com";
     "ninjaproxy.ninja";
     "nirsoft.net";
+    "nishinippon.co.jp";
     "nitter.cc";
     "nitter.net";
     "niu.moe";
@@ -2752,6 +2778,7 @@
     "okayfreedom.com";
     "okcoin.com";
     "okex.com";
+    "okinawatimes.co.jp";
     "okk.tw";
     "oklink.com";
     "okpool.me";
@@ -2918,6 +2945,7 @@
     "pinterest.ph";
     "pinterest.pt";
     "pinterest.se";
+    "pinview.com.tw";
     "pixeldrain.com";
     "pixelqi.com";
     "pixiv.net";
@@ -2987,6 +3015,7 @@
     "presentation.new";
     "presentationzen.com";
     "president.ir";
+    "president.jp";
     "presidentlee.tw";
     "prestige-av.com";
     "primevideo.com";
@@ -3322,9 +3351,11 @@
     "slides.com";
     "slides.new";
     "slideshare.net";
+    "slownews.com";
     "slutmoonbeam.com";
     "sm-miracle.com";
     "smartdnsproxy.com";
+    "smartnews.com";
     "smh.com.au";
     "smn.news";
     "snapseed.com";
@@ -3504,6 +3535,7 @@
     "taiwanjustice.net";
     "taiwanncf.org.tw";
     "taiwannews.com.tw";
+    "taiwantimes.com.tw";
     "taiwantoday.tw";
     "taiwantt.org.tw";
     "talkatone.com";
@@ -3518,6 +3550,7 @@
     "tapatalk.com";
     "taptap.io";
     "tardigrade.io";
+    "taronews.tw";
     "tarr.uspto.gov";
     "taup.net";
     "taweet.com";
@@ -3559,6 +3592,9 @@
     "tg-me.com";
     "tg.dev";
     "tgstat.com";
+    "thaiexaminer.com";
+    "thaipbsworld.com";
+    "thaipublica.org";
     "the-sun.com";
     "theatlantic.com";
     "theatrum-belli.com";
@@ -3709,6 +3745,7 @@
     "token.im";
     "tokenlon.im";
     "tokenplus.app";
+    "tokyo-np.co.jp";
     "tokyo-porn-tube.com";
     "tokyocn.com";
     "tomp3.cc";
@@ -3848,6 +3885,7 @@
     "twtkr.com";
     "twttr.com";
     "tx.me";
+    "txbiz.tv-tokyo.co.jp";
     "tybio.com.tw";
     "tycool.com";
     "typepad.com";
@@ -4233,6 +4271,7 @@
     "www.websnapr.com";
     "www.xicons.org";
     "www.zensur.freerk.com";
+    "www3.nhk.or.jp";
     "wxw.cat";
     "wxw.moe";
     "x-art.com";
@@ -4339,6 +4378,7 @@
     "yobit.net";
     "yobt.tv";
     "yogichen.org";
+    "yomiuri.co.jp";
     "you-get.org";
     "you.com";
     "youjizz.com";
@@ -4444,4 +4484,4 @@
 }
 
 /ip dns cache flush
-/log info "GFW domain list updated with 4432 domains"
+/log info "GFW domain list updated with 4472 domains"
